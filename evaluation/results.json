@@ -1,0 +1,113 @@
+{
+  "threshold": 0.8,
+  "extraction_accuracy": 1.0,
+  "match_precision": 1.0,
+  "match_recall": 0.9412,
+  "additional_metrics": {
+    "lines_evaluated": 19,
+    "rfqs_evaluated": [
+      "rfq_01_email",
+      "rfq_02_clearwater",
+      "rfq_03_tricounty"
+    ],
+    "auto_accepted": 15,
+    "auto_accepted_correct": 15,
+    "auto_accept_accuracy": 1.0,
+    "review_rate": 0.2105,
+    "unmatchable_lines": 2,
+    "unmatchable_lines_left_null": 2,
+    "threshold_sweep": [
+      {
+        "threshold": 0.5,
+        "match_precision": 1.0,
+        "match_recall": 1.0,
+        "auto_accepted": 15,
+        "auto_accepted_correct": 15,
+        "auto_accept_accuracy": 1.0,
+        "review_rate": 0.2105
+      },
+      {
+        "threshold": 0.55,
+        "match_precision": 1.0,
+        "match_recall": 1.0,
+        "auto_accepted": 15,
+        "auto_accepted_correct": 15,
+        "auto_accept_accuracy": 1.0,
+        "review_rate": 0.2105
+      },
+      {
+        "threshold": 0.6,
+        "match_precision": 1.0,
+        "match_recall": 1.0,
+        "auto_accepted": 15,
+        "auto_accepted_correct": 15,
+        "auto_accept_accuracy": 1.0,
+        "review_rate": 0.2105
+      },
+      {
+        "threshold": 0.65,
+        "match_precision": 1.0,
+        "match_recall": 1.0,
+        "auto_accepted": 15,
+        "auto_accepted_correct": 15,
+        "auto_accept_accuracy": 1.0,
+        "review_rate": 0.2105
+      },
+      {
+        "threshold": 0.7,
+        "match_precision": 1.0,
+        "match_recall": 1.0,
+        "auto_accepted": 15,
+        "auto_accepted_correct": 15,
+        "auto_accept_accuracy": 1.0,
+        "review_rate": 0.2105
+      },
+      {
+        "threshold": 0.75,
+        "match_precision": 1.0,
+        "match_recall": 1.0,
+        "auto_accepted": 15,
+        "auto_accepted_correct": 15,
+        "auto_accept_accuracy": 1.0,
+        "review_rate": 0.2105
+      },
+      {
+        "threshold": 0.8,
+        "match_precision": 1.0,
+        "match_recall": 0.9412,
+        "auto_accepted": 15,
+        "auto_accepted_correct": 15,
+        "auto_accept_accuracy": 1.0,
+        "review_rate": 0.2105
+      },
+      {
+        "threshold": 0.85,
+        "match_precision": 1.0,
+        "match_recall": 0.9412,
+        "auto_accepted": 15,
+        "auto_accepted_correct": 15,
+        "auto_accept_accuracy": 1.0,
+        "review_rate": 0.2105
+      },
+      {
+        "threshold": 0.9,
+        "match_precision": 1.0,
+        "match_recall": 0.8824,
+        "auto_accepted": 15,
+        "auto_accepted_correct": 15,
+        "auto_accept_accuracy": 1.0,
+        "review_rate": 0.2105
+      },
+      {
+        "threshold": 0.95,
+        "match_precision": 1.0,
+        "match_recall": 0.5882,
+        "auto_accepted": 10,
+        "auto_accepted_correct": 10,
+        "auto_accept_accuracy": 1.0,
+        "review_rate": 0.4737
+      }
+    ],
+    "lines_not_fully_correct": []
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "rfq_id": "rfq_04_handwritten",
+  "customer_id": null,
+  "customer_name": null,
+  "lines": [
+    {
+      "line": 1,
+      "as_written": "Photo of a handwritten list (rfq_04_handwritten.png)",
+      "quantity": null,
+      "unit": null,
+      "ridgeline_part_number": null,
+      "match_method": null,
+      "confidence": null,
+      "needs_review": true,
+      "flags": [
+        "stub"
+      ],
+      "note": "Image RFQ: reading photos is not implemented yet. A person needs to transcribe the list before it can be quoted."
+    }
+  ],
+  "non_item_rows": []
+}
