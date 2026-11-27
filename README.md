@@ -2,7 +2,7 @@
 
 ## Repository
 
-- GitHub: _add link here_
+- GitHub: https://github.com/ferjozsot23/ridgeline-fs
 
 ## How to Run
 
